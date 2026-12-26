@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-const TELEGRAM_URL = 'https://t.me/liekvd';
+const TELEGRAM_URL = 'https://t.me/liekevd';
 
 function isTikTokBrowser(userAgent: string) {
   return /TikTok|musical_ly|BytedanceWebview|trill/i.test(userAgent);
